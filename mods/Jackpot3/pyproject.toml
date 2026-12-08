@@ -1,0 +1,10 @@
+[project]
+name = "Jackpot3"
+version = "1.0.0"
+description = "Slot machines only give the best prizes: legendaries (and E-tech) on Vault Line, Loot Boxer, Hi Jinx and Claptrap."
+authors = [{ name = "Angel" }]
+license = "MIT"
+
+[tool.sdkmod]
+name = "Jackpot"
+supported_games = ["BL3"]
